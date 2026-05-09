@@ -1,0 +1,29 @@
+body{
+    margin: 50px;
+}
+.myph{
+    width: 150px;
+}
+.card{
+    /* border: 2px dotted rgb(4, 4, 66); */
+    display: flex;
+    justify-content: center ;
+    justify-content: space-around;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 450px;
+    background-color : #ddebf8;
+    color: #2b2839;
+    border-bottom: 10px solid #d8cefe;
+    /* border: 2px dotted rgb(4, 4, 66); */
+}
+.border_blue{
+    
+}
+.details{
+    /* border: 2px dotted rgb(4, 4, 66); */
+    /* /* margin-left: 50px; */
+    margin-top: 35px;
+    justify-content: center;
+}
